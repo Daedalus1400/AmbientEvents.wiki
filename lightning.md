@@ -7,7 +7,9 @@ Must be "lightning".
 
 ## target
 Accepts a string. Valid values are "player", and "nearplayer".
+
 "player" causes the lightning bolt to strike exactly on the player.
+
 "nearplayer" causes the lightning bolt to strike within <radius> blocks in X and Z of the player at random
 
 ## radius
