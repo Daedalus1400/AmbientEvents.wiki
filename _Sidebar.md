@@ -6,6 +6,6 @@
 ### timeofday
 ### worldtime
 ### timesincesleep
-## Actions
+## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
 ### lightning
 ### potioneffect
