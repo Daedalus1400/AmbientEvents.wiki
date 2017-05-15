@@ -7,5 +7,5 @@
 ### worldtime
 ### timesincesleep
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
-### lightning
+### [lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)
 ### potioneffect
