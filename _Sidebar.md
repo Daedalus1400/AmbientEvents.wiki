@@ -2,7 +2,7 @@
 ## [Overview](https://github.com/Daedalus1400/AmbientEvents/wiki/Overview)
 ## Details
 ### Conditions
-    playerpos
+    [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)
     timeofday
     worldtime
     timesincesleep
