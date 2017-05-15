@@ -10,7 +10,7 @@ Accepts a string. Valid values are "player", and "nearplayer".
 
 "player" causes the lightning bolt to strike exactly on the player.
 
-"nearplayer" causes the lightning bolt to strike within <radius> blocks in X and Z of the player at random
+"nearplayer" causes the lightning bolt to strike within "radius" blocks in X and Z of the player at random
 
 ## radius
 Accepts a positive integer. Only needed when "target" is "nearplayer".
