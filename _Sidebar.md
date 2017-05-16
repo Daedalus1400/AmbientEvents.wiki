@@ -3,6 +3,8 @@
 ### [Roadmap](https://github.com/Daedalus1400/AmbientEvents/wiki/Roadmap)
 # [Details](https://github.com/Daedalus1400/AmbientEvents/wiki/Details)
 ## Conditions
+[alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)
+
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)
 
 timeofday
