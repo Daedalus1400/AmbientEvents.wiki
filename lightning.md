@@ -1,6 +1,8 @@
 # Description:
 The lightning action creates a lightning bolt.
 
+Added in release version 0.1.0
+
 # Arguments:
 ## type
 Must be "lightning".
@@ -12,11 +14,15 @@ Accepts a string. Valid values are "player", and "nearplayer".
 
 "nearplayer" causes the lightning bolt to strike within "radius" blocks in X and Z of the player at random
 
+"nearplayer" added in release version 0.1.1
+
 ## radius
-Accepts a positive integer. Only needed when "target" is "nearplayer".
+Accepts a positive number. Default value is 1.
+
+Added in release version 0.1.1
 
 ## chance
-Accepts a positive integer.
+Accepts a positive integer.  Default value is 1.
 
 # Example Usage:
 The following example has a 1 in 20 chance to strikes the player with lighting:
