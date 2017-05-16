@@ -10,7 +10,7 @@
 timesincesleep  
 worldtime
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
-chat
+chat  
 [lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)  
 playsound
 potioneffect
