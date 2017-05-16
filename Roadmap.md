@@ -4,9 +4,11 @@ Features beyond version 1.0.0 are speculative and subject to change.
 # Features For Version 1.0.0:
 ## Conditions:
 1. (done 0.1.0) Player position
-2. (not started) Time of day
-3. (not started) Time since world start
+2. (ready 0.2.0) Time of day
+3. (ready 0.2.0) Time since world start
 4. (incomplete) Time since player's last successful sleep
+5. (ready 0.2.0) Always true
+6. (ready 0.2.0) Random chance
 
 ## Actions:
 1. (ready 0.2.0) Call down lightning
