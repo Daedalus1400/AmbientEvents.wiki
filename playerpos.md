@@ -23,4 +23,4 @@ The following example represents a check on the players Y location:
 
 This is will evaluate as:
 
-    player.posY > 100
+    player.posY > 100;
