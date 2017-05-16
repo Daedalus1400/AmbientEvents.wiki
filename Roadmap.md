@@ -12,6 +12,7 @@ Features beyond version 1.0.0 are speculative and subject to change.
 1. (ready 0.2.0) Call down lightning
 2. (not started) Apply vanilla potion effects
 3. (not started) Play vanilla sounds
+4. (not started) Send messages to chat
 
 ## Generics:
 ### Numbers:
