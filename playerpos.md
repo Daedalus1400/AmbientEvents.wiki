@@ -1,6 +1,8 @@
 # Description:
 The playerpos condition checks the position of the player in one dimension.
 
+Added in release version 0.1.0
+
 # Arguments:
 ## type
 Must be "playerpos".
