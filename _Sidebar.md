@@ -6,7 +6,7 @@
 [alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)  
 [chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)  
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
-timeofday  
+[timeofday](https://github.com/Daedalus1400/AmbientEvents/wiki/timeofday)  
 worldtime  
 timesincesleep
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
