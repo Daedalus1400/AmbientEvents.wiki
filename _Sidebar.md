@@ -7,12 +7,13 @@
 [chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)  
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
 [timeofday](https://github.com/Daedalus1400/AmbientEvents/wiki/timeofday)  
-worldtime  
-timesincesleep
+timesincesleep  
+worldtime
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
+chat
 [lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)  
-potioneffect  
 playsound
+potioneffect
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
 [random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)  
