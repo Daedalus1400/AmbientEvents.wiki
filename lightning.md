@@ -8,7 +8,7 @@ Added in release version 0.1.0
 Must be "lightning".
 
 ## target
-Accepts a string. Valid values are "player", and "nearplayer".
+Accepts a string. Valid values are "player", and "nearplayer". Default value is "player".
 
 "player" causes the lightning bolt to strike exactly on the player.
 
