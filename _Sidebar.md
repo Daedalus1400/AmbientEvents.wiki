@@ -13,7 +13,16 @@ timesincesleep
 [lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)
 
 potioneffect
+
+playsound
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
 [random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)
+
+randompick
+
+sequencepick
 ### String Generics
+randompick
+
+sequencepick
