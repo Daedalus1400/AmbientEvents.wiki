@@ -15,5 +15,5 @@ timesincesleep
 potioneffect
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
-random
+[random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)
 ### String Generics
