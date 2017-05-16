@@ -1,5 +1,5 @@
 # Overview
-In order to make the system more flexible, arguments' values are implemented as generic types.  When an argument requires a number/string it can be given a literal number/string, or an object that pretends to be a number/string.  By wrapping primitives, an argument can have a value that changes as needed.  This can be as simple as a random number generator instead of a fixed value, or something more complex, for example, mapping the players position to a probability.
+In order to make the system more flexible, arguments' values are implemented as generic types.  When an argument requires a number/string it can be given a literal number/string, or an object that pretends to be a number/string.  By wrapping primitives, an argument can have a value that changes as needed.  This can be as simple as a random number generator instead of a fixed value, or something more complex, for example mapping the players position to a probability.
 
 # It's not turtles all the way down
 In order to keep the mod somewhat sane and well behaved, generic values can only be given as values to "condition" or "action" arguments.  Generics cannot be used as arguments in generics.  Generics also cannot be used as the "type" of conditions, actions, or generics, since "type" is treated as a declaration, not an argument.
