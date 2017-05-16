@@ -3,29 +3,21 @@
 ### [Roadmap](https://github.com/Daedalus1400/AmbientEvents/wiki/Roadmap)
 # [Details](https://github.com/Daedalus1400/AmbientEvents/wiki/Details)
 ## Conditions
-[alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)
-
-[playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)
-
-timeofday
-
-worldtime
-
+[alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)  
+[chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)
+[playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
+timeofday  
+worldtime  
 timesincesleep
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
-[lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)
-
-potioneffect
-
+[lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)  
+potioneffect  
 playsound
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
-[random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)
-
-randompick
-
+[random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)  
+randompick  
 sequencepick
 ### String Generics
-randompick
-
+randompick  
 sequencepick
