@@ -4,7 +4,7 @@
 # [Details](https://github.com/Daedalus1400/AmbientEvents/wiki/Details)
 ## Conditions
 [alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)  
-[chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)
+[chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)  
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
 timeofday  
 worldtime  
