@@ -12,8 +12,8 @@ Features beyond version 1.0.0 are speculative and subject to change.
 
 ## Actions:
 1. (done 0.2.0) Call down lightning
-2. (ready 0.3.0) Apply vanilla potion effects
-3. (not started) Play vanilla sounds
+2. (done 0.3.0) Apply vanilla potion effects
+3. (done 0.3.0) Play vanilla sounds
 4. (usable 0.2.0) Send messages to chat
 
 ## Generics:
@@ -28,6 +28,3 @@ Features beyond version 1.0.0 are speculative and subject to change.
 
 # Features For Version 2.0.0:
 In-game GUI for creating/removing/editing events.  GUI accessed by using a creative-only item.  Will allow reloading event configs so that changes can be tested without restarting Minecraft or reloading _all_ mod configs.
-
-# Features For Version 3.0.0:
-Create a modular system to allow plugin-style mods to add sounds that can be used with the "playsound" action.  This is so that pack makers can include only the sounds that they need, preventing bloating the modpack's size with unnecessary audio files.
