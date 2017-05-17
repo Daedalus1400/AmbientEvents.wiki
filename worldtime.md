@@ -1,5 +1,5 @@
 # Description:
-The worldtime condition checks the time since the most recent sunrise.
+The worldtime condition checks the time since the server started.
 
 Added in release version 0.2.0
 
