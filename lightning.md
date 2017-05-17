@@ -12,12 +12,12 @@ Accepts a string. Valid values are "player", and "nearplayer". Default value is 
 
 "player" causes the lightning bolt to strike exactly on the player.
 
-"nearplayer" causes the lightning bolt to strike within "radius" blocks in X and Z of the player at random.  Added in release version 0.1.1
+"nearplayer" causes the lightning bolt to strike within "radius" blocks in X and Z of the player at random.  Added in release version 0.2.0
 
 ## radius
 Accepts a positive number. Default value is 1.
 
-Added in release version 0.1.1
+Added in release version 0.2.0
 
 ## chance
 Accepts a positive integer.  Default value is 1.
