@@ -4,21 +4,21 @@ Features beyond version 1.0.0 are speculative and subject to change.
 # Features For Version 1.0.0:
 ## Conditions:
 1. (done 0.1.0) Player position
-2. (ready 0.2.0) Time of day
-3. (ready 0.2.0) Time since world start
+2. (done 0.2.0) Time of day
+3. (done 0.2.0) Time since world start
 4. (usable) Time since player's last successful sleep
-5. (ready 0.2.0) Always true
-6. (ready 0.2.0) Random chance
+5. (done 0.2.0) Always true
+6. (done 0.2.0) Random chance
 
 ## Actions:
-1. (ready 0.2.0) Call down lightning
+1. (done 0.2.0) Call down lightning
 2. (not started) Apply vanilla potion effects
 3. (not started) Play vanilla sounds
 4. (usable) Send messages to chat
 
 ## Generics:
 ### Numbers:
-1. (ready 0.2.0) Random number between given bounds
+1. (done 0.2.0) Random number between given bounds
 2. (not started) Randomly pick from given list
 3. (not started) Sequentially pick from given list
 
