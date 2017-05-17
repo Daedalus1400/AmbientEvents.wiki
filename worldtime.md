@@ -1,5 +1,5 @@
 # Description:
-The worldtime condition checks the time since the server started.
+The worldtime condition checks how many in game days have passed since world start.
 
 Added in release version 0.2.0
 
@@ -11,10 +11,10 @@ Must be "worldtime".
 Accepts a string.  Valid values are "<", and ">".
 
 ## value
-Accepts a number.  Number of days since server start.
+Accepts a number.  Number of days since world start.
 
 # Example Usage:
-The following example checks whether the server has been up for more than 2 in game days (~40 minutes):
+The following example checks whether more than 2 in game days (~40 minutes) have passed in the world:
 
     {"type": "worldtime", "comparison": ">", "value": 2}
 
