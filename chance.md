@@ -1,7 +1,7 @@
 # Description:
 The chance condition checks the output of a random number generator.
 
-Added in release version 0.1.0
+Added in release version 0.2.0
 
 # Arguments:
 ## type
