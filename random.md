@@ -1,7 +1,7 @@
 # Description:
 The random generic generates a random number within a specified range.
 
-Added in release version 0.1.1
+Added in release version 0.2.0
 
 # Arguments:
 ## type
