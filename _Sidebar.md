@@ -8,7 +8,7 @@
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
 [timeofday](https://github.com/Daedalus1400/AmbientEvents/wiki/timeofday)  
 [timesincesleep](https://github.com/Daedalus1400/AmbientEvents/wiki/timesincesleep)  
-worldtime
+[worldtime](https://github.com/Daedalus1400/AmbientEvents/wiki/worldtime)
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
 chat  
 [lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)  
