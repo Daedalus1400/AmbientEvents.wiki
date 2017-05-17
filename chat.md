@@ -11,7 +11,7 @@ Must be "chat".
 Accepts a string. 
 
 ## chance
-Accepts a positive integer.  Default value is 1.
+Accepts a number.  Default value is 1.
 
 # Example Usage:
 The following example sends "Hello World!" to the player's chat:
