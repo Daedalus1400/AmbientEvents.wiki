@@ -12,7 +12,7 @@ Features beyond version 1.0.0 are speculative and subject to change.
 
 ## Actions:
 1. (done 0.2.0) Call down lightning
-2. (not started) Apply vanilla potion effects
+2. (ready 0.3.0) Apply vanilla potion effects
 3. (not started) Play vanilla sounds
 4. (usable 0.2.0) Send messages to chat
 
