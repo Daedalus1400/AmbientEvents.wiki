@@ -6,7 +6,7 @@ Features beyond version 1.0.0 are speculative and subject to change.
 1. (done 0.1.0) Player position
 2. (done 0.2.0) Time of day
 3. (done 0.2.0) Time since world start
-4. (usable) Time since player's last successful sleep
+4. (usable 0.2.0) Time since player's last successful sleep
 5. (done 0.2.0) Always true
 6. (done 0.2.0) Random chance
 
@@ -14,7 +14,7 @@ Features beyond version 1.0.0 are speculative and subject to change.
 1. (done 0.2.0) Call down lightning
 2. (not started) Apply vanilla potion effects
 3. (not started) Play vanilla sounds
-4. (usable) Send messages to chat
+4. (usable 0.2.0) Send messages to chat
 
 ## Generics:
 ### Numbers:
