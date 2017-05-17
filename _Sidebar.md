@@ -12,7 +12,7 @@
 ## [Actions](https://github.com/Daedalus1400/AmbientEvents/wiki/Actions)
 chat  
 [lightning](https://github.com/Daedalus1400/AmbientEvents/wiki/lightning)  
-playsound
+playsound  
 potioneffect
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
