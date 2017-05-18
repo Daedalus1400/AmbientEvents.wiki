@@ -6,7 +6,7 @@
 4. (usable 0.2.0) Time since player's last successful sleep
 5. (done 0.2.0) Always true
 6. (done 0.2.0) Random chance
-7. (not started) Once
+7. (done 0.4.0) Once
 
 ## Actions:
 1. (done 0.2.0) Call down lightning
@@ -17,12 +17,12 @@
 ## Generics:
 ### Numbers:
 1. (done 0.2.0) Random number between given bounds
-2. (not started) Randomly pick from given list
+2. (done 0.4.0) Randomly pick from given list
 3. (done 0.4.0) Sequentially pick from given list
 4. (not started) Map value range to another range
 
 ### Strings:
-1. (not started) Randomly pick from given list
+1. (done 0.4.0) Randomly pick from given list
 2. (done 0.4.0) Sequentially pick from given list
 
 ### Chat Text:
