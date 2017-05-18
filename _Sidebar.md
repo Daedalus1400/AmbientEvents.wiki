@@ -2,7 +2,7 @@
 # [Overview](https://github.com/Daedalus1400/AmbientEvents/wiki/Overview)
 ### [Roadmap](https://github.com/Daedalus1400/AmbientEvents/wiki/Roadmap)
 # [Details](https://github.com/Daedalus1400/AmbientEvents/wiki/Details)
-## Conditions
+## [Conditions](https://github.com/Daedalus1400/AmbientEvents/wiki/Conditions)
 [alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)  
 [chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)  
 [once](https://github.com/Daedalus1400/AmbientEvents/wiki/once)  
