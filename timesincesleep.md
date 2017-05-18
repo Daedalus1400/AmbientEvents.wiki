@@ -11,7 +11,7 @@ Must be "timesincesleep".
 Accepts a string.  Valid values are "<", and ">".
 
 ## value
-Accepts a number.  Number of days since last sleep completed
+Accepts a number.  Number of days since last sleep completed.
 
 # Example Usage:
 The following example checks if the player has slept in the past two in game days (~40 minutes real time):
