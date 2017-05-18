@@ -6,6 +6,7 @@
 4. (usable 0.2.0) Time since player's last successful sleep
 5. (done 0.2.0) Always true
 6. (done 0.2.0) Random chance
+7. (not started) Once
 
 ## Actions:
 1. (done 0.2.0) Call down lightning
