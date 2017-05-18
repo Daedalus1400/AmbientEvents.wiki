@@ -5,6 +5,7 @@
 ## Conditions
 [alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)  
 [chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)  
+[once](https://github.com/Daedalus1400/AmbientEvents/wiki/once)  
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
 [timeofday](https://github.com/Daedalus1400/AmbientEvents/wiki/timeofday)  
 [timesincesleep](https://github.com/Daedalus1400/AmbientEvents/wiki/timesincesleep)  
