@@ -17,8 +17,8 @@
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
 [random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)  
-randompick  
+[randompick](https://github.com/Daedalus1400/AmbientEvents/wiki/randompicknumber)  
 sequencepick
 ### String Generics
-randompick  
+[randompick](https://github.com/Daedalus1400/AmbientEvents/wiki/randompickstring)  
 sequencepick
