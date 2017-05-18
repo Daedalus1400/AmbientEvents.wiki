@@ -12,7 +12,8 @@ Accepts a string.  Valid values are the name of any sound event registered in Mi
 
     soundevent.getRegistryName().getResourcePath()
 
-where "soundevent" is the SoundEvent object registered by the mod during initialization.
+where "soundevent" is the SoundEvent object registered by the mod during initialization.  
+Note that SoundEvents may have multiple sound files associated with them.  It is not possible to select which sound file is played from a SoundEvent.
 
 ## category
 Accepts a string.  Indicates which volume slider in the menu affects this sound.  Valid values are:
