@@ -1,5 +1,5 @@
 # Description:
-The sequentialpick generic picks sequentiall from a specified list, looping when it gets to the end.  This page details usage for numbers.
+The sequentialpick generic picks sequentially from a specified list, looping when it gets to the end.  This page details usage for numbers.
 
 Added in release version 0.4.0
 
