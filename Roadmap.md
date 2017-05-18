@@ -23,5 +23,9 @@
 1. (not started) Randomly pick from given list
 2. (not started) Sequentially pick from given list
 
+### Chat Text:
+1. (not started) Randomly pick from given list
+2. (not started) Sequentially pick from given list
+
 # Features For Version 1.0.0:
 In-game GUI for creating/removing/editing events.  GUI accessed by using a creative-only item.  Will allow reloading event configs so that changes can be tested without restarting Minecraft or reloading _all_ mod configs.
