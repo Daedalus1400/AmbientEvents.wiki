@@ -11,6 +11,6 @@ Must be "sequentialpick".
 Accepts an array of numbers.
 
 # Example Usage:
-The following example applies nausea to the player for 100 ticks, then 200, and then 300:
+The following example applies nausea to the player for 100 ticks the first time the action executes, then 200 the second time, and then 300 the third time:
 
     {"type": "potioneffect", "effect": "nausea", "duration": {"type": "sequentialpick", "value": [100, 200, 300]}}
