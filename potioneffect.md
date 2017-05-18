@@ -49,4 +49,4 @@ Accepts a number.  Default value is 1.
 # Example Usage:
 The following example will apply slowness II to the player:
 
-    {"type": "potion effect", "effect": "slowness", "amplifier": 1}
+    {"type": "potioneffect", "effect": "slowness", "amplifier": 1}
