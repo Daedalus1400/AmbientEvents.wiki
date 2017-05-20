@@ -1,5 +1,5 @@
 # Description:
-The timesincesleep condition checks how long since the player successfully slept.
+The timesincesleep condition checks how long since the player successfully slept.  The time of last sleep is set to the current world time on logon.
 
 Added in release version 0.2.0
 
