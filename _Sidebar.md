@@ -4,6 +4,7 @@
 # [Details](https://github.com/Daedalus1400/AmbientEvents/wiki/Details)
 ## [Conditions](https://github.com/Daedalus1400/AmbientEvents/wiki/Conditions)
 [alwaystrue](https://github.com/Daedalus1400/AmbientEvents/wiki/alwaystrue)  
+[canseesky](https://github.com/Daedalus1400/AmbientEvents/wiki/canseesky)  
 [chance](https://github.com/Daedalus1400/AmbientEvents/wiki/chance)  
 [once](https://github.com/Daedalus1400/AmbientEvents/wiki/once)  
 [playerpos](https://github.com/Daedalus1400/AmbientEvents/wiki/playerpos)  
