@@ -11,7 +11,7 @@
 ## Actions:
 1. (done 0.2.0) Call down lightning
 2. (done 0.3.0) Apply vanilla potion effects
-3. (done 0.3.0) Play vanilla sounds
+3. (done 0.3.0) Play sounds
 4. (done 0.2.0) Send messages to chat
 
 ## Generics:
