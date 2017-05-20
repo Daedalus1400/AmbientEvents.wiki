@@ -19,7 +19,7 @@
 1. (done 0.2.0) Random number between given bounds
 2. (done 0.4.0) Randomly pick from given list
 3. (done 0.4.0) Sequentially pick from given list
-4. (not started) Map value range to another range
+4. (done 0.5.0) Map value range to another range
 
 ### Strings:
 1. (done 0.4.0) Randomly pick from given list
