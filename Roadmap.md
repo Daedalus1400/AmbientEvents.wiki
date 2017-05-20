@@ -3,7 +3,7 @@
 1. (done 0.1.0) Player position
 2. (done 0.2.0) Time of day
 3. (done 0.2.0) Time since world start
-4. (usable 0.2.0) Time since player's last successful sleep
+4. (done 0.2.0) Time since player's last successful sleep
 5. (done 0.2.0) Always true
 6. (done 0.2.0) Random chance
 7. (done 0.4.0) Once
