@@ -17,6 +17,7 @@
 [potioneffect](https://github.com/Daedalus1400/AmbientEvents/wiki/potioneffect)
 ## [Generics](https://github.com/Daedalus1400/AmbientEvents/wiki/Generics)
 ### Number Generics
+[map](https://github.com/Daedalus1400/AmbientEvents/wiki/mapnumber)
 [random](https://github.com/Daedalus1400/AmbientEvents/wiki/random)  
 [randompick](https://github.com/Daedalus1400/AmbientEvents/wiki/randompicknumber)  
 [sequentialpick](https://github.com/Daedalus1400/AmbientEvents/wiki/sequentialpicknumber)
