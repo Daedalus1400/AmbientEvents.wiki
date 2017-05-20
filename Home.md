@@ -8,4 +8,4 @@ The structure of these events is simple and modular, allowing any combination of
 
 Releases can be downloaded at [the curseforge page.](https://minecraft.curseforge.com/projects/ambient-effects)  Keep in mind that this mod is still in development, and therefore may have bugs.  Any bugs found should be reported to the issue tracker here on github.
 
-As of version 0.5.0, the actions, conditions, and generics are finalized in function and use.  Excepting game or mod breaking bugs, all valid config files written for V0.5.0 or later will be valid in all future versions of the mod.
+As of version 0.5.0, the actions, conditions, and generics are finalized in function and use.  Excepting game or mod breaking bugs, all valid JSON written for V0.5.0 or later will be valid in all future versions of the mod.
