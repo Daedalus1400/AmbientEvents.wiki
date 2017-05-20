@@ -19,10 +19,6 @@ An example of a valid event is given here:
 
 This event creates a 1 in 20 chance of striking the player with lightning every second while the player's Y position is above 100.
 
-# IMPORTANT NOTE:
-
-Due to the way forge parses config files, all of the text that makes up the JSON object must be on a single line.  When editing by hand, it is recommended to compose the JSON using newlines, tabs, etc. to format to preference, then remove the unnecessary white spaces to consolidate down to a single line of text.
-
 ## Types
 
 All objects, condition, action, and generic, have a number of arguments that define how the object functions.  Only one argument is common to all objects, and that is "type".  The value of this must be a literal string that matches the name of a condition, action, or generic, depending on the location.  If an unknown type is entered, then an error will be generated in the console, the event that contains the invalid type will not be created, and Minecraft will continue as usual.  Types are specific to the object being represented.  For example: a "type" of "playerpos" (a condition) will cause en error if given when the system is expecting an action or generic.
