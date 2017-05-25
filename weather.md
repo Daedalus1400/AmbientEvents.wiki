@@ -1,7 +1,7 @@
 # Description:
 The weather condition checks against weather.
 
-Added in release version 0.5.1
+Added in release version 0.6.0
 
 # Arguments:
 ## type
