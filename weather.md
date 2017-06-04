@@ -1,5 +1,5 @@
 # Description:
-The weather condition checks against weather.
+The weather condition checks the current weather.
 
 Added in release version 0.6.0
 
